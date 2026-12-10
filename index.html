@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <style>
+        .login{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+        .login .log{
+          margin-top: 50px;
+          text-align: center;
+          background-color: #e47200;
+          color: black;
+          border: none;
+          border-radius: 50px;
+          cursor: pointer;
+          padding: 12px 50px;
+          font-size: 22px;
+          font-weight: bold;
+          font-style: italic;
+        }
+        .signup{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+        .sign{
+           margin-top: 10px;
+          text-align: center;
+          background-color: black;
+          color: white;
+          border: none;
+          border-radius: 50px;
+          cursor: pointer;
+          padding: 12px 50px;
+          font-size: 22px;
+          font-weight: bold;
+          font-style: italic;
+        }
+        .log{
+          opacity: 0;
+          animation: slideUp 1.5s ease forwards;
+          animation-delay: 1.4s;
+        }
+        .sign{
+          opacity: 0;
+          animation: slideUp 1.5s ease forwards;
+          animation-delay: 2.2s;
+        }
+        .W{
+          text-align: center; 
+          font-family: arial;
+          opacity: 0;
+          animation: slideUp 1.5s ease forwards;
+        }
+        .to{
+          text-align: center;
+          font-family: Arial;
+          opacity: 0;
+          animation: slideUp 1.5s ease forwards;
+          animation-delay: 0.8s;
+        }
+        .ZAK{
+          text-align: center;
+          font-family: arial;
+          opacity: 0;
+          animation: slideUp 1.5s ease forwards;
+          animation-delay: 1.6s;
+        }
+        @keyframes slideUp {
+          from {
+            opacity: 0;
+            transform: translateY(50px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+          
+        }
+      </style>
+    <title>ZAKA HOMES</title>
+    </head>
+    <body>
+      <div style="background-color: black;
+      height: 250px;
+      padding: 20px;
+      color: white;
+      border-radius: 20px;
+      ">
+      <h1 class="W">WELCOME</h1>
+      <P class="to">to</P>
+      <h1 class="ZAK" style="color: #e47200;">ZAKA HOMES</h1>
+    </div>
+    <div class="login">
+    <button class="log">Log In</button>
+    </div>
+    <div class="signup">
+    <button class="sign">Sign Up</button>
+    </div>
+    </body>
+</html>
