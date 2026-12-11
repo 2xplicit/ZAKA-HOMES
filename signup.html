@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .top{
+                text-align: center;
+                font-family: Arial;
+            }
+            .up{
+                margin-top: 50px;
+                color: #6a7077;
+            }
+            .ten{
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+                margin-bottom: 10px;
+            }
+            .ten input{
+                width: 100%;
+                height: 55px;
+                background-color: #ff7900;
+                border: none;
+                border-radius: 50px;
+                padding: 0 25px;
+                box-sizing: border-box;
+                font-size: 18px;
+                font-style: italic;
+                font-weight: bold;
+                color: white;
+                outline: none;
+            }
+            .ten input::placeholder{
+                color: white;
+                opacity: 1;
+            }
+             .ph{
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+            }
+            .ph input{
+                width: 100%;
+                height: 55px;
+                background-color: #ff7900;
+                border: none;
+                border-radius: 50px;
+                padding: 0 25px;
+                box-sizing: border-box;
+                font-size: 18px;
+                font-style: italic;
+                font-weight: bold;
+                color: white;
+                outline: none;
+            }
+            .ph input::placeholder{
+                color: white;
+                opacity: 1;
+            }
+            .start{
+                width: 100%;
+                margin-top: 10px;
+            }
+            .start label{
+                display: flex;
+                font-size: 20px;
+                font-weight: bold;
+                font-style: italic;
+                color: #333;
+                margin-bottom: 5px;
+            }
+            .Password{
+                display: flex;
+                justify-content: space-between;
+                gap: 10px;
+            }
+            .Password input{
+                width: 50px;
+                height: 65px;
+                background-color: #ff7900;
+                border: none;
+                border-radius: 6px;
+                outline: none;
+                text-align: center;
+                font-size: 25px;
+                color: white;
+                font-weight: bold;
+                box-sizing: border-box;
+            }
+            .remember{
+                margin-top: 20px;
+            }
+             .signup{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+        .sign{
+           margin-top: 10px;
+          text-align: center;
+          background-color: black;
+          color: white;
+          border: none;
+          border-radius: 50px;
+          cursor: pointer;
+          padding: 12px 50px;
+          font-size: 22px;
+          font-weight: bold;
+          font-style: italic;
+        }
+        .al{
+            text-align: center;
+            margin-top: 20px;
+        }
+        </style>
+        <title>ZAKA HOMES</title>
+    </head>
+    <body>
+        <h1 class="top"><i>Welcome To Zaka Homes</i></h1>
+        <p class="up"><b>Sign up to get started</b></p>
+        <form>
+            <div class="ten">
+            <input type="text" placeholder="User Name">
+            </div>
+            <div class="ph">
+            <input type="tel" placeholder="Phone Number">
+            </div>
+            <div class="start">
+                <label>Password</label>
+                <div class="Password">
+                    <input type="password" maxlength="1">
+                    <input type="password" maxlength="1">
+                    <input type="password" maxlength="1">
+                     <input type="password" maxlength="1">
+                    <input type="password" maxlength="1">
+                    <input type="password" maxlength="1">
+                </div>
+            </div>
+        </form>
+                    <div class="remember">
+                <input type="checkbox" id="remember-me">
+                <label for="remember">Remember me</label>
+            </div>
+            <div class="signup">
+    <button class="sign">Sign Up</button>
+    </div>
+    <p class="al">Already have an account <a href="">log in</a></p> 
+    </body>
+</html>
