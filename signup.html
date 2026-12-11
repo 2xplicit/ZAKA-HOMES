@@ -7,14 +7,14 @@
                 font-family: Arial;
             }
             .up{
-                margin-top: 50px;
+                margin-top: 80px;
                 color: #6a7077;
             }
             .ten{
                 display: flex;
                 flex-direction: column;
                 gap: 25px;
-                margin-bottom: 10px;
+                margin-bottom: 50px;
             }
             .ten input{
                 width: 100%;
@@ -59,7 +59,7 @@
             }
             .start{
                 width: 100%;
-                margin-top: 10px;
+                margin-top: 30px;
             }
             .start label{
                 display: flex;
@@ -88,12 +88,14 @@
                 box-sizing: border-box;
             }
             .remember{
-                margin-top: 20px;
+                margin-top: 40px;
+                font-weight: bold;
             }
              .signup{
           display: flex;
           justify-content: center;
           align-items: center;
+          margin-top: 30px;
         }
         .sign{
            margin-top: 10px;
@@ -111,6 +113,10 @@
         .al{
             text-align: center;
             margin-top: 20px;
+            font-weight: bold;
+        }
+        .pas{
+            font-weight: bold;
         }
         </style>
         <title>ZAKA HOMES</title>
@@ -123,17 +129,17 @@
             <input type="text" placeholder="User Name">
             </div>
             <div class="ph">
-            <input type="tel" placeholder="Phone Number">
+            <input type="tel" placeholder="Phone Number" inputmode="numeric" maxlength="11" required>
             </div>
             <div class="start">
-                <label>Password</label>
+                <label class="pas">Password</label>
                 <div class="Password">
-                    <input type="password" maxlength="1">
-                    <input type="password" maxlength="1">
-                    <input type="password" maxlength="1">
-                     <input type="password" maxlength="1">
-                    <input type="password" maxlength="1">
-                    <input type="password" maxlength="1">
+                    <input type="password" maxlength="1" inputmode="numeric">
+                    <input type="password" maxlength="1" inputmode="numeric">
+                    <input type="password" maxlength="1" inputmode="numeric">
+                     <input type="password" maxlength="1" inputmode="numeric">
+                    <input type="password" maxlength="1" inputmode="numeric">
+                    <input type="password" maxlength="1" inputmode="numeric">
                 </div>
             </div>
         </form>
